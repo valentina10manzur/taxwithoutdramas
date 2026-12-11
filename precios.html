@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Precios | Tax Without Drama</title>
+    <meta
+      name="description"
+      content="Todo lo necesario para gestionar una actividad profesional habitual, con software y asesoría en una sola cuota."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Tax Without Drama" />
+    <meta property="og:title" content="Precios | Tax Without Drama" />
+    <meta
+      property="og:description"
+      content="Todo lo necesario para gestionar una actividad profesional habitual, con software y asesoría en una sola cuota."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/contenidos.css" />
+    <script src="js/menu.js"></script>
+  </head>
+  <body>
+    <!-- Cabecera: logo, menú principal y acceso al área de clientes -->
+    <header class="header">
+      <a
+        class="header__logo logo"
+        href="index.html"
+        title="Tax Without Drama, inicio"
+        aria-label="Tax Without Drama, inicio"
+      >
+        <span class="logo__mark" aria-hidden="true">T/</span>
+        <span class="logo__text">
+          <span class="logo__line">Tax without</span>
+          <span class="logo__line">drama</span>
+        </span>
+      </a>
+      <button
+        class="header__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span class="header__toggle-icon" aria-hidden="true">
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+        </span>
+      </button>
+      <!-- Menú principal; en móvil lo abre el botón de la cabecera -->
+      <nav
+        class="header__nav"
+        id="menu-principal"
+        aria-label="Navegación principal"
+      >
+        <ul class="header__list">
+          <li class="header__item">
+            <a class="header__link" href="servicios.html" title="Servicios"
+              >Servicios</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="ser-autonomo.html"
+              title="Ser autónomo"
+              >Ser autónomo</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="como-ayudamos.html"
+              title="Cómo ayudamos"
+              >Cómo ayudamos</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="precios.html"
+              title="Precios"
+              aria-current="page"
+              >Precios</a
+            >
+          </li>
+          <li class="header__item header__item--login">
+            <a class="header__link" href="acceder.html" title="Acceder"
+              >Acceder</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <a class="header__login" href="acceder.html" title="Acceder">
+        Acceder <span class="header__login-arrow" aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Contenido de la página -->
+    <main>
+      <!-- Migas de pan -->
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item">
+            <a class="breadcrumbs__link" href="index.html" title="Inicio"
+              >Inicio</a
+            >
+          </li>
+          <li class="breadcrumbs__item" aria-current="page">Precios</li>
+        </ol>
+      </nav>
+
+      <!-- Cabecera de la página: etiqueta, título y entradilla -->
+      <section class="hero">
+        <div class="hero__content">
+          <p class="hero__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span> Precio claro
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__line">Una tarifa.</span>
+            <em class="hero__accent">Cero letra pequeña.</em>
+          </h1>
+        </div>
+        <p class="hero__subtitle">
+          Todo lo necesario para gestionar una actividad profesional habitual,
+          con software y asesoría en una sola cuota.
+        </p>
+      </section>
+
+      <!-- Tarifa: la tarjeta del plan y lo que incluye en detalle -->
+      <section class="pricing" aria-labelledby="plan-autonomo">
+        <!-- Tarjeta del plan, con el sello de «más elegido» -->
+        <article class="pricing__card">
+          <p class="pricing__card-badge">Más elegido</p>
+          <div class="pricing__card-header">
+            <div class="pricing__card-info">
+              <h2 class="pricing__card-eyebrow" id="plan-autonomo">
+                Plan autónomo
+              </h2>
+              <p class="pricing__card-desc">
+                Gestión completa para trabajar y dormir tranquilo.
+              </p>
+            </div>
+            <p class="pricing__card-amount">
+              <strong class="pricing__price">49</strong>
+              <span class="pricing__period"
+                ><span class="pricing__period-line">€ + IVA</span>
+                <span class="pricing__period-line">/ mes</span></span
+              >
+            </p>
+          </div>
+          <ul class="pricing__features">
+            <li class="pricing__feature">Alta incluida</li>
+            <li class="pricing__feature">Impuestos trimestrales y anuales</li>
+            <li class="pricing__feature">Facturación y gastos</li>
+            <li class="pricing__feature">Asesor asignado</li>
+            <li class="pricing__feature">Consultas ilimitadas</li>
+            <li class="pricing__feature">Sin permanencia</li>
+          </ul>
+          <a
+            class="pricing__cta btn"
+            href="contacto.html"
+            title="Probar 30 días gratis"
+            ><span class="btn__text">Probar 30 días gratis</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" /></svg
+          ></a>
+        </article>
+        <!-- Qué incluye la cuota, punto por punto -->
+        <div class="pricing__details">
+          <h2 class="pricing__details-title">Qué incluye, en detalle</h2>
+          <ul class="pricing__details-list">
+            <li class="pricing__details-item">
+              Configuración y revisión inicial
+            </li>
+            <li class="pricing__details-item">
+              Presentación de modelos activos
+            </li>
+            <li class="pricing__details-item">
+              Declaraciones informativas habituales
+            </li>
+            <li class="pricing__details-item">Panel y archivo documental</li>
+            <li class="pricing__details-item">Avisos y cierre trimestral</li>
+            <li class="pricing__details-item">
+              Soporte fiscal durante todo el año
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Comparativa: nosotros, una gestoría o hacerlo solo -->
+      <section class="comparison">
+        <p class="comparison__eyebrow eyebrow">
+          <span class="eyebrow__mark" aria-hidden="true">◆</span> Compara con
+          calma
+        </p>
+        <h2 class="comparison__title" id="tres-formas">
+          Tres formas de hacerlo.
+        </h2>
+        <!-- La tabla se desplaza dentro de su caja en móvil, sin mover la página -->
+        <div
+          class="comparison__scroll"
+          role="region"
+          aria-labelledby="tres-formas"
+          tabindex="0"
+        >
+          <table class="comparison__table">
+            <thead>
+              <tr class="comparison__row comparison__row--head">
+                <td class="comparison__cell"></td>
+                <th class="comparison__cell" scope="col">Nosotros</th>
+                <th class="comparison__cell" scope="col">Gestoría</th>
+                <th class="comparison__cell" scope="col">Tú solo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="comparison__row">
+                <th class="comparison__cell comparison__cell--name" scope="row">
+                  Precio previsible
+                </th>
+                <td class="comparison__cell">Sí</td>
+                <td class="comparison__cell">A veces</td>
+                <td class="comparison__cell">No aplica</td>
+              </tr>
+              <tr class="comparison__row">
+                <th class="comparison__cell comparison__cell--name" scope="row">
+                  Datos en tiempo real
+                </th>
+                <td class="comparison__cell">Sí</td>
+                <td class="comparison__cell">No habitual</td>
+                <td class="comparison__cell">Manual</td>
+              </tr>
+              <tr class="comparison__row">
+                <th class="comparison__cell comparison__cell--name" scope="row">
+                  Asesor personal
+                </th>
+                <td class="comparison__cell">Incluido</td>
+                <td class="comparison__cell">Incluido</td>
+                <td class="comparison__cell">No</td>
+              </tr>
+              <tr class="comparison__row">
+                <th class="comparison__cell comparison__cell--name" scope="row">
+                  Tiempo invertido
+                </th>
+                <td class="comparison__cell">Mínimo</td>
+                <td class="comparison__cell">Medio</td>
+                <td class="comparison__cell">Alto</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Condiciones: qué cuesta extra, la prueba gratis y la cancelación -->
+      <section class="terms">
+        <ul class="terms__grid">
+          <li class="terms__card">
+            <span class="terms__numb">01</span>
+            <h3 class="terms__title">Qué cuesta extra</h3>
+            <p class="terms__desc">
+              Solo trabajos no relacionados con la gestión habitual: recursos,
+              inspecciones complejas, sociedades o trámites laborales. Siempre
+              con presupuesto previo.
+            </p>
+          </li>
+          <li class="terms__card">
+            <span class="terms__numb">02</span>
+            <h3 class="terms__title">30 días gratis</h3>
+            <p class="terms__desc">
+              Conoces el panel, organizamos tu información y hablas con el
+              equipo. Sin tarjeta y sin compromiso.
+            </p>
+          </li>
+          <li class="terms__card">
+            <span class="terms__numb">03</span>
+            <h3 class="terms__title">Cancelación</h3>
+            <p class="terms__desc">
+              Puedes cancelar cuando quieras. Cerramos el periodo en curso y te
+              entregamos tus documentos ordenados.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Preguntas frecuentes, con <details> nativo -->
+      <section class="faq">
+        <div class="faq__header">
+          <p class="faq__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span> Preguntas
+            frecuentes
+          </p>
+          <h2 class="faq__title">Lo importante, explicado normal.</h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">01</span>
+              <span class="faq__question-text">¿El IVA está incluido?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              El precio es de 49 € al mes más IVA, que podrás deducir si tu
+              actividad tiene derecho a ello.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">02</span>
+              <span class="faq__question-text">¿La renta está incluida?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              Incluimos la renta vinculada a tu actividad económica. Situaciones
+              patrimoniales complejas se valoran antes.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">03</span>
+              <span class="faq__question-text"
+                >¿Puedo cancelar durante la prueba?</span
+              >
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              Sí. Los primeros 30 días no requieren tarjeta y puedes decidir sin
+              compromiso.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Llamada final: hablar con un asesor -->
+      <section class="cta-banner">
+        <p class="cta-banner__eyebrow">¿Tu caso es distinto?</p>
+        <h2 class="cta-banner__title">
+          Cuéntanos tu caso. <em class="cta-banner__accent">Te escuchamos.</em>
+        </h2>
+        <a
+          class="cta-banner__button btn btn--light"
+          href="contacto.html"
+          title="Hablar con un asesor"
+          ><span class="btn__text">Hablar con un asesor</span>
+          <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2 8h12M9 3l5 5-5 5" /></svg
+        ></a>
+      </section>
+
+      <!-- Siguiente página -->
+      <a class="next-step" href="contacto.html" title="Contacto"
+        ><span class="next-step__label">Siguiente página</span>
+        <span class="next-step__title">Contacto</span>
+        <svg
+          class="icon next-step__arrow"
+          viewBox="0 0 16 16"
+          aria-hidden="true"
+        >
+          <path d="M3 13 13 3M5 3h8v8" /></svg
+      ></a>
+    </main>
+
+    <!-- Pie: lema, enlaces por secciones y datos de la empresa -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__pitch">
+          <a
+            class="footer__logo logo logo--light"
+            href="index.html"
+            title="Tax Without Drama, inicio"
+            aria-label="Tax Without Drama, inicio"
+          >
+            <span class="logo__mark" aria-hidden="true">T/</span>
+            <span class="logo__text">
+              <span class="logo__line">Tax without</span>
+              <span class="logo__line">drama</span>
+            </span>
+          </a>
+          <p class="footer__tagline">
+            Los impuestos son inevitables. El drama no.
+          </p>
+          <a
+            class="footer__cta btn btn--light btn--small"
+            href="contacto.html"
+            title="Hablemos"
+          >
+            <span class="btn__text">Hablemos</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+        <!-- Enlaces del pie: producto -->
+        <nav class="footer__col" aria-labelledby="pie-producto">
+          <h2 class="footer__title" id="pie-producto">Producto</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="servicios.html" title="Servicios"
+                >Servicios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="servicio-alta-autonomo.html"
+                title="Alta de autónomo"
+                >Alta de autónomo</a
+              >
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="precios.html" title="Precios"
+                >Precios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="pequenos-negocios.html"
+                title="Para pequeños negocios"
+                >Para pequeños negocios</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- Pie: aprende, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-aprende">Aprende</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Guías fiscales</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Calendario fiscal</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Diccionario sin jerga</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Historias reales</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Pie: legal, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-legal">Legal</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Privacidad</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Cookies</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Términos</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Contacto</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Tax Without Drama, S.L.</p>
+        <p class="footer__place">Hecho en Barcelona / Para toda España</p>
+        <p class="footer__social">
+          <span class="footer__social-item">Instagram ↗</span>
+          <span class="footer__social-item">LinkedIn ↗</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

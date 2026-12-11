@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alta de autónomo | Tax Without Drama</title>
+    <meta
+      name="description"
+      content="Empezar debería consistir en conseguir clientes, no en interpretar formularios. Nosotros dejamos tu actividad bien configurada desde el primer día."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Tax Without Drama" />
+    <meta property="og:title" content="Alta de autónomo | Tax Without Drama" />
+    <meta
+      property="og:description"
+      content="Empezar debería consistir en conseguir clientes, no en interpretar formularios. Nosotros dejamos tu actividad bien configurada desde el primer día."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <!-- Cabecera: logo, menú principal y acceso al área de clientes -->
+    <header class="header">
+      <a
+        class="header__logo logo"
+        href="index.html"
+        title="Tax Without Drama, inicio"
+        aria-label="Tax Without Drama, inicio"
+      >
+        <span class="logo__mark" aria-hidden="true">T/</span>
+        <span class="logo__text">
+          <span class="logo__line">Tax without</span>
+          <span class="logo__line">drama</span>
+        </span>
+      </a>
+      <button
+        class="header__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span class="header__toggle-icon" aria-hidden="true">
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+        </span>
+      </button>
+      <!-- Menú principal; en móvil lo abre el botón de la cabecera -->
+      <nav
+        class="header__nav"
+        id="menu-principal"
+        aria-label="Navegación principal"
+      >
+        <ul class="header__list">
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="servicios.html"
+              title="Servicios"
+              aria-current="page"
+              >Servicios</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="ser-autonomo.html"
+              title="Ser autónomo"
+              >Ser autónomo</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="como-ayudamos.html"
+              title="Cómo ayudamos"
+              >Cómo ayudamos</a
+            >
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="precios.html" title="Precios"
+              >Precios</a
+            >
+          </li>
+          <li class="header__item header__item--login">
+            <a class="header__link" href="acceder.html" title="Acceder"
+              >Acceder</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <a class="header__login" href="acceder.html" title="Acceder">
+        Acceder <span class="header__login-arrow" aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Contenido de la página -->
+    <main>
+      <!-- Migas de pan -->
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item">
+            <a class="breadcrumbs__link" href="index.html" title="Inicio"
+              >Inicio</a
+            >
+          </li>
+          <li class="breadcrumbs__item">Servicios</li>
+          <li class="breadcrumbs__item" aria-current="page">
+            Alta de autónomo
+          </li>
+        </ol>
+      </nav>
+
+      <!-- Cabecera de la página: etiqueta, título y entradilla -->
+      <section class="hero">
+        <div class="hero__content">
+          <p class="hero__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span>
+            Servicio / Alta de autónomo
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__line">Darte de alta.</span>
+            <em class="hero__accent">Sin pisar Hacienda.</em>
+          </h1>
+        </div>
+        <p class="hero__subtitle">
+          Empezar debería consistir en conseguir clientes, no en interpretar
+          formularios. Nosotros dejamos tu actividad bien configurada desde el
+          primer día.
+        </p>
+      </section>
+
+      <!-- Sección 01: qué incluye el servicio -->
+      <section class="guide">
+        <span class="guide__numb">01</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Qué hacemos por ti</h2>
+          <p class="guide__intro">
+            Preparamos y presentamos tu alta censal y en Seguridad Social,
+            comprobando que cada dato encaje con la actividad que realmente vas
+            a ejercer.
+          </p>
+          <ul class="guide__checklist">
+            <li class="guide__check">
+              Modelo 036 o 037 y obligaciones fiscales
+            </li>
+            <li class="guide__check">Alta en RETA con la base adecuada</li>
+            <li class="guide__check">Elección de epígrafe IAE y código CNAE</li>
+            <li class="guide__check">
+              Solicitud de tarifa plana cuando aplica
+            </li>
+          </ul>
+        </div>
+        <p class="guide__aside">
+          Una mala elección inicial puede cambiar cómo facturas y qué impuestos
+          presentas.
+        </p>
+      </section>
+
+      <!-- Sección 02: los plazos, en una línea de tiempo -->
+      <section class="guide">
+        <span class="guide__numb">02</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Del día 0 a trabajar</h2>
+          <p class="guide__intro">
+            El proceso completo se resuelve online y normalmente queda listo en
+            menos de 48 horas.
+          </p>
+          <ol class="timeline">
+            <li class="timeline__step">
+              <span class="timeline__time">DÍA 0</span>
+              <span class="timeline__text">Nos cuentas qué haces</span>
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__time">+ 2 H</span>
+              <span class="timeline__text"
+                >Revisamos actividad y bonificaciones</span
+              >
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__time">+ 24 H</span>
+              <span class="timeline__text">Firmas la autorización online</span>
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__time">≤ 48 H</span>
+              <span class="timeline__text">Alta presentada y confirmada</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Sección 03: documentos que hay que aportar -->
+      <section class="guide">
+        <span class="guide__numb">03</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Documentos que necesitas</h2>
+          <p class="guide__intro">
+            Nada de carpetas interminables. Te pediremos la información mínima
+            para acreditar tu identidad, actividad y fecha de inicio.
+          </p>
+          <ul class="guide__checklist">
+            <li class="guide__check">DNI o NIE en vigor</li>
+            <li class="guide__check">Número de la Seguridad Social</li>
+            <li class="guide__check">IBAN para domiciliar la cuota</li>
+            <li class="guide__check">
+              Dirección de actividad y fecha prevista
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sección 04: errores habituales que se evitan -->
+      <section class="guide">
+        <span class="guide__numb">04</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Errores que evitamos</h2>
+          <p class="guide__intro">
+            Revisamos incompatibilidades, fechas, epígrafes y bonificaciones
+            antes de enviar nada.
+          </p>
+          <ul class="guide__checklist">
+            <li class="guide__check">
+              Empezar a facturar antes de estar dado de alta
+            </li>
+            <li class="guide__check">
+              Elegir un epígrafe que obliga a presentar modelos innecesarios
+            </li>
+            <li class="guide__check">
+              Perder la tarifa plana por una fecha incorrecta
+            </li>
+            <li class="guide__check">No comunicar una actividad secundaria</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Preguntas frecuentes, con <details> nativo -->
+      <section class="faq">
+        <div class="faq__header">
+          <p class="faq__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span>
+            Preguntas frecuentes
+          </p>
+          <h2 class="faq__title">Lo importante, explicado normal.</h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">01</span>
+              <span class="faq__question-text"
+                >¿Puedo darme de alta siendo asalariado?</span
+              >
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              Sí. Es una situación de pluriactividad. Revisaremos qué
+              bonificaciones te convienen y cómo afecta a tus cotizaciones.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">02</span>
+              <span class="faq__question-text">¿Qué fecha de alta elijo?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              Normalmente la fecha en la que empiezas a prestar servicios o
+              asumir gastos de actividad. La revisamos contigo para evitar
+              cuotas o riesgos innecesarios.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">03</span>
+              <span class="faq__question-text"
+                >¿Tengo que ir a algún sitio?</span
+              >
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              No. La autorización, las altas y la entrega de documentos se
+              realizan online.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Llamada final: hablar con un asesor -->
+      <section class="cta-banner">
+        <p class="cta-banner__eyebrow">¿Tu caso es distinto?</p>
+        <h2 class="cta-banner__title">
+          Cuéntanos tu caso.
+          <em class="cta-banner__accent">Te escuchamos.</em>
+        </h2>
+        <a
+          class="cta-banner__button btn btn--light"
+          href="contacto.html"
+          title="Hablar con un asesor"
+        >
+          <span class="btn__text">Hablar con un asesor</span>
+          <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2 8h12M9 3l5 5-5 5" />
+          </svg>
+        </a>
+      </section>
+
+      <!-- Siguiente página -->
+      <a
+        class="next-step"
+        href="servicio-impuestos-trimestrales.html"
+        title="Impuestos trimestrales"
+      >
+        <span class="next-step__label">Siguiente página</span>
+        <span class="next-step__title">Impuestos trimestrales</span>
+        <svg
+          class="icon next-step__arrow"
+          viewBox="0 0 16 16"
+          aria-hidden="true"
+        >
+          <path d="M3 13 13 3M5 3h8v8" />
+        </svg>
+      </a>
+    </main>
+
+    <!-- Pie: lema, enlaces por secciones y datos de la empresa -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__pitch">
+          <a
+            class="footer__logo logo logo--light"
+            href="index.html"
+            title="Tax Without Drama, inicio"
+            aria-label="Tax Without Drama, inicio"
+          >
+            <span class="logo__mark" aria-hidden="true">T/</span>
+            <span class="logo__text">
+              <span class="logo__line">Tax without</span>
+              <span class="logo__line">drama</span>
+            </span>
+          </a>
+          <p class="footer__tagline">
+            Los impuestos son inevitables. El drama no.
+          </p>
+          <a
+            class="footer__cta btn btn--light btn--small"
+            href="contacto.html"
+            title="Hablemos"
+          >
+            <span class="btn__text">Hablemos</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+        <!-- Enlaces del pie: producto -->
+        <nav class="footer__col" aria-labelledby="pie-producto">
+          <h2 class="footer__title" id="pie-producto">Producto</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="servicios.html" title="Servicios"
+                >Servicios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="servicio-alta-autonomo.html"
+                title="Alta de autónomo"
+                >Alta de autónomo</a
+              >
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="precios.html" title="Precios"
+                >Precios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="pequenos-negocios.html"
+                title="Para pequeños negocios"
+                >Para pequeños negocios</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- Pie: aprende, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-aprende">Aprende</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Guías fiscales</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Calendario fiscal</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Diccionario sin jerga</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Historias reales</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Pie: legal, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-legal">Legal</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Privacidad</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Cookies</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Términos</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Contacto</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Tax Without Drama, S.L.</p>
+        <p class="footer__place">Hecho en Barcelona / Para toda España</p>
+        <p class="footer__social">
+          <span class="footer__social-item">Instagram ↗</span>
+          <span class="footer__social-item">LinkedIn ↗</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

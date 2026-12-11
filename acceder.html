@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Acceder | Tax Without Drama</title>
+    <meta
+      name="description"
+      content="Área de clientes. Tu espacio fiscal. Todo en orden."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Tax Without Drama" />
+    <meta property="og:title" content="Acceder | Tax Without Drama" />
+    <meta
+      property="og:description"
+      content="Área de clientes. Tu espacio fiscal. Todo en orden."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/portada.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <!-- Cabecera: logo, menú principal y acceso al área de clientes -->
+    <header class="header">
+      <a
+        class="header__logo logo"
+        href="index.html"
+        title="Tax Without Drama, inicio"
+        aria-label="Tax Without Drama, inicio"
+      >
+        <span class="logo__mark" aria-hidden="true">T/</span>
+        <span class="logo__text">
+          <span class="logo__line">Tax without</span>
+          <span class="logo__line">drama</span>
+        </span>
+      </a>
+      <button
+        class="header__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span class="header__toggle-icon" aria-hidden="true">
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+        </span>
+      </button>
+      <!-- Menú principal; en móvil lo abre el botón de la cabecera -->
+      <nav
+        class="header__nav"
+        id="menu-principal"
+        aria-label="Navegación principal"
+      >
+        <ul class="header__list">
+          <li class="header__item">
+            <a class="header__link" href="servicios.html" title="Servicios"
+              >Servicios</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="ser-autonomo.html"
+              title="Ser autónomo"
+              >Ser autónomo</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="como-ayudamos.html"
+              title="Cómo ayudamos"
+              >Cómo ayudamos</a
+            >
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="precios.html" title="Precios"
+              >Precios</a
+            >
+          </li>
+          <li class="header__item header__item--login">
+            <a
+              class="header__link"
+              href="acceder.html"
+              title="Acceder"
+              aria-current="page"
+              >Acceder</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <a
+        class="header__login"
+        href="acceder.html"
+        title="Acceder"
+        aria-current="page"
+      >
+        Acceder <span class="header__login-arrow" aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Contenido de la página: acceso al área de clientes -->
+    <main class="login">
+      <!-- Panel de acceso: etiqueta, título, formulario y ayuda -->
+      <section class="login__panel">
+        <p class="login__eyebrow eyebrow">
+          <span class="eyebrow__mark" aria-hidden="true">◆</span>
+          Área de clientes
+        </p>
+        <h1 class="login__title">
+          <span class="login__line">Tu espacio fiscal.</span>
+          <em class="login__accent">Todo en orden.</em>
+        </h1>
+        <!-- Formulario de acceso: por POST, porque lleva contraseña -->
+        <form class="login__form form" action="acceder.html" method="post">
+          <div class="form__field">
+            <label class="form__label" for="acceder-email">Email</label>
+            <input
+              class="form__input"
+              id="acceder-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+            />
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="acceder-clave">Contraseña</label>
+            <input
+              class="form__input"
+              id="acceder-clave"
+              name="clave"
+              type="password"
+              autocomplete="current-password"
+            />
+          </div>
+          <button class="form__button btn" type="submit">
+            <span class="btn__text">Acceder</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </button>
+        </form>
+        <a
+          class="login__help"
+          href="contacto.html"
+          title="¿Necesitas ayuda para acceder?"
+        >
+          ¿Necesitas ayuda para acceder?
+          <span class="login__help-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <!-- Lateral: tarjeta de muestra del panel de cliente -->
+      <aside class="login__aside">
+        <p class="login__tag">PRIVATE / SECURE</p>
+        <div class="preview-card">
+          <span class="preview-card__eyebrow">LIVE / TU ESPACIO FISCAL</span>
+          <p class="preview-card__label">Próximo trimestre</p>
+          <strong class="preview-card__metric">EN ORDEN</strong>
+          <small class="preview-card__note">Última actualización · ahora</small>
+          <span class="preview-card__bar" aria-hidden="true"
+            ><span class="preview-card__progress"></span
+          ></span>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Pie: lema, enlaces por secciones y datos de la empresa -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__pitch">
+          <a
+            class="footer__logo logo logo--light"
+            href="index.html"
+            title="Tax Without Drama, inicio"
+            aria-label="Tax Without Drama, inicio"
+          >
+            <span class="logo__mark" aria-hidden="true">T/</span>
+            <span class="logo__text">
+              <span class="logo__line">Tax without</span>
+              <span class="logo__line">drama</span>
+            </span>
+          </a>
+          <p class="footer__tagline">
+            Los impuestos son inevitables. El drama no.
+          </p>
+          <a
+            class="footer__cta btn btn--light btn--small"
+            href="contacto.html"
+            title="Hablemos"
+          >
+            <span class="btn__text">Hablemos</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+        <!-- Enlaces del pie: producto -->
+        <nav class="footer__col" aria-labelledby="pie-producto">
+          <h2 class="footer__title" id="pie-producto">Producto</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="servicios.html" title="Servicios"
+                >Servicios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="servicio-alta-autonomo.html"
+                title="Alta de autónomo"
+                >Alta de autónomo</a
+              >
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="precios.html" title="Precios"
+                >Precios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="pequenos-negocios.html"
+                title="Para pequeños negocios"
+                >Para pequeños negocios</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- Pie: aprende, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-aprende">Aprende</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Guías fiscales</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Calendario fiscal</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Diccionario sin jerga</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Historias reales</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Pie: legal, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-legal">Legal</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Privacidad</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Cookies</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Términos</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Contacto</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Tax Without Drama, S.L.</p>
+        <p class="footer__place">Hecho en Barcelona / Para toda España</p>
+        <p class="footer__social">
+          <span class="footer__social-item">Instagram ↗</span>
+          <span class="footer__social-item">LinkedIn ↗</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tax Without Drama | Tus impuestos. Sin el drama.</title>
+    <meta
+      name="description"
+      content="Fiscalidad clara para autónomos, freelancers y pequeños negocios. Software útil y asesoría humana en un mismo sitio."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Tax Without Drama" />
+    <meta
+      property="og:title"
+      content="Tax Without Drama | Tus impuestos. Sin el drama."
+    />
+    <meta
+      property="og:description"
+      content="Fiscalidad clara para autónomos, freelancers y pequeños negocios. Software útil y asesoría humana en un mismo sitio."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/portada.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Cabecera: logo, menú principal y acceso al área de clientes -->
+    <header class="header">
+      <a
+        class="header__logo logo"
+        href="index.html"
+        title="Tax Without Drama, inicio"
+        aria-label="Tax Without Drama, inicio"
+      >
+        <span class="logo__mark" aria-hidden="true">T/</span>
+        <span class="logo__text">
+          <span class="logo__line">Tax without</span>
+          <span class="logo__line">drama</span>
+        </span>
+      </a>
+      <button
+        class="header__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span class="header__toggle-icon" aria-hidden="true">
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+        </span>
+      </button>
+      <!-- Menú principal; en móvil lo abre el botón de la cabecera -->
+      <nav
+        class="header__nav"
+        id="menu-principal"
+        aria-label="Navegación principal"
+      >
+        <ul class="header__list">
+          <li class="header__item">
+            <a class="header__link" href="servicios.html" title="Servicios"
+              >Servicios</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="ser-autonomo.html"
+              title="Ser autónomo"
+              >Ser autónomo</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="como-ayudamos.html"
+              title="Cómo ayudamos"
+              >Cómo ayudamos</a
+            >
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="precios.html" title="Precios"
+              >Precios</a
+            >
+          </li>
+          <li class="header__item header__item--login">
+            <a class="header__link" href="acceder.html" title="Acceder"
+              >Acceder</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <a class="header__login" href="acceder.html" title="Acceder">
+        Acceder <span class="header__login-arrow" aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Contenido de la página: cinco pantallas, como en el Figma -->
+    <main>
+      <!-- Pantalla 1: titular, llamadas a la acción y vista previa del panel -->
+      <section class="hero hero--portada screen">
+        <div class="hero__content">
+          <div class="hero__meta">
+            <p class="hero__eyebrow eyebrow">
+              <span class="eyebrow__mark" aria-hidden="true">◆</span>
+              Gestoría online para gente que hace cosas
+            </p>
+            <span class="hero__code">ES / 2026 / TWD—01</span>
+          </div>
+          <h1 class="hero__title">
+            <span class="hero__line">Tus impuestos.</span>
+            <em class="hero__accent">Sin el drama.</em>
+          </h1>
+          <p class="hero__subtitle">
+            Fiscalidad clara para autónomos, freelancers y pequeños negocios.
+            Software útil y asesoría humana en un mismo sitio.
+          </p>
+
+          <!-- Llamadas a la acción: precios y servicios -->
+          <div class="hero__actions">
+            <a class="btn" href="precios.html" title="Empieza sin compromiso">
+              <span class="btn__text">Empieza sin compromiso</span>
+              <svg
+                class="icon btn__icon"
+                viewBox="0 0 16 16"
+                aria-hidden="true"
+              >
+                <path d="M2 8h12M9 3l5 5-5 5" />
+              </svg>
+            </a>
+            <a
+              class="hero__link"
+              href="servicios.html"
+              title="Ver cómo funciona"
+            >
+              Ver cómo funciona
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 13 13 3M5 3h8v8" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Valoración de los clientes, con sus iniciales -->
+          <div class="trust">
+            <span class="status-dot"></span>
+            <p class="trust__text">
+              <strong>4,9/5</strong> por más de 1.200 autónomos
+            </p>
+            <div class="trust__avatars" aria-hidden="true">
+              <span class="trust__avatar">MC</span>
+              <span class="trust__avatar">JL</span>
+              <span class="trust__avatar">AR</span>
+            </div>
+          </div>
+
+          <!-- Qué lleva el archivo fiscal -->
+          <div class="hero__services">
+            <p class="hero__services-label">Archivo fiscal</p>
+            <p class="hero__service">Hacienda</p>
+            <p class="hero__service">Seguridad Social</p>
+            <p class="hero__service">Asesor personal</p>
+          </div>
+        </div>
+
+        <!-- Vista previa del panel: una composición ilustrativa que se lee como una sola imagen -->
+        <div
+          class="hero__media"
+          role="img"
+          aria-label="Vista previa del panel de control"
+        >
+          <div class="hero__media-head">
+            <span>PRIVATE / SECURE</span>
+            <span class="hero__media-tag">LIVE DATA</span>
+          </div>
+          <figure class="hero__photo">
+            <picture>
+              <source srcset="assets/img/foto-estudio.webp" type="image/webp" />
+              <img
+                class="hero__photo-img"
+                src="assets/img/foto-estudio.jpg"
+                alt="Profesional trabajando desde un estudio luminoso"
+                width="300"
+                height="385"
+                loading="lazy"
+              />
+            </picture>
+            <figcaption class="hero__photo-caption">
+              PERSONAS REALES / NEGOCIOS REALES
+            </figcaption>
+          </figure>
+          <p class="hero__archive">
+            <span class="hero__archive-line">Tu archivo fiscal</span>
+            <strong class="hero__archive-accent">En orden.</strong>
+          </p>
+          <p class="hero__swatch">
+            <span class="hero__swatch-line">DOC—036</span>
+            <span class="hero__swatch-line">IVA / IRPF</span>
+            <span class="hero__swatch-line">RETA</span>
+          </p>
+
+          <!-- Panel de muestra: saldo, próximo trimestre y un ticket -->
+          <div class="dashboard">
+            <div class="dashboard__top">
+              <p class="dashboard__hello">
+                <span class="dashboard__kicker">TU ESPACIO FISCAL</span>
+                <strong class="dashboard__greeting">Buenos días, Ana.</strong>
+              </p>
+              <span class="dashboard__year">2026 ↗</span>
+            </div>
+            <div class="dashboard__balance">
+              <span class="dashboard__label">Dinero disponible</span>
+              <strong class="dashboard__amount">3.842,60 €</strong>
+              <small class="dashboard__note"
+                >Después de impuestos y gastos</small
+              >
+              <p class="dashboard__figures">
+                <span class="dashboard__figure">
+                  INGRESOS <b class="dashboard__figure-value">6.280 €</b>
+                </span>
+                <span class="dashboard__figure">
+                  RESERVA FISCAL <b class="dashboard__figure-value">1.406 €</b>
+                </span>
+              </p>
+            </div>
+            <div class="dashboard__quarter">
+              <p class="dashboard__quarter-head">
+                <span class="dashboard__small">PRÓXIMO TRIMESTRE</span>
+                <b class="dashboard__status">En orden</b>
+              </p>
+              <p class="dashboard__row">
+                <span class="dashboard__small">Modelo 303 · IVA</span>
+                <strong>840,20 €</strong>
+              </p>
+              <p class="dashboard__row">
+                <span class="dashboard__small">Modelo 130 · IRPF</span>
+                <strong>566,00 €</strong>
+              </p>
+              <span class="dashboard__progress">
+                <span class="dashboard__progress-bar"></span>
+              </span>
+              <small class="dashboard__small"
+                >Revisaremos todo contigo antes del 20 de julio.</small
+              >
+            </div>
+            <p class="receipt">
+              <span class="receipt__check">✓</span>
+              <span class="receipt__text">
+                <b class="receipt__title">Ticket procesado</b>
+                <small class="receipt__detail"
+                  >Adobe · 64,18 € · Deducible</small
+                >
+              </span>
+            </p>
+          </div>
+          <p class="hero__caption">Panel / Resumen fiscal / Tiempo real</p>
+          <p class="hero__folio">01 / CLIENT SPACE</p>
+        </div>
+      </section>
+
+      <!-- Pantalla 2: los cuatro servicios en tabla y una opinión -->
+      <section class="services services--portada screen">
+        <div class="services__heading">
+          <p class="services__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span>
+            Todo lo que una gestoría debería hacer
+          </p>
+          <h2 class="services__heading-title">
+            <span class="services__line">Menos papeleo.</span>
+            <em class="services__accent">Más control.</em>
+          </h2>
+          <p class="services__intro">
+            Tecnología para verlo todo. Especialistas para resolver lo
+            importante. Sin citas, sin carpetas y sin hablar en código fiscal.
+          </p>
+        </div>
+
+        <!-- Tabla de servicios: cada fila enlaza a su página -->
+        <div class="services__table">
+          <p class="services__table-header">
+            <span>Servicio</span>
+            <span>Qué incluye</span>
+            <span>Compromiso</span>
+          </p>
+          <ul class="services__list">
+            <li class="services__item">
+              <a
+                class="services__row"
+                href="servicio-alta-autonomo.html"
+                title="Alta de autónomo"
+              >
+                <div class="services__title">
+                  <span class="services__numb">01</span>
+                  <h3 class="services__name">Alta de autónomo</h3>
+                </div>
+                <p class="services__desc">
+                  Nos ocupamos del 036/037, RETA y epígrafes. Tú solo empiezas.
+                </p>
+                <div class="services__meta">
+                  <span class="services__meta-text">48 h</span>
+                  <svg
+                    class="icon services__arrow"
+                    viewBox="0 0 16 16"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 13 13 3M5 3h8v8" />
+                  </svg>
+                </div>
+              </a>
+            </li>
+            <li class="services__item">
+              <a
+                class="services__row"
+                href="servicio-impuestos-trimestrales.html"
+                title="Impuestos trimestrales"
+              >
+                <div class="services__title">
+                  <span class="services__numb">02</span>
+                  <h3 class="services__name">Impuestos trimestrales</h3>
+                </div>
+                <p class="services__desc">
+                  IVA, IRPF y modelos al día, revisados por una persona de
+                  verdad.
+                </p>
+                <div class="services__meta">
+                  <span class="services__meta-text">Sin sustos</span>
+                  <svg
+                    class="icon services__arrow"
+                    viewBox="0 0 16 16"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 13 13 3M5 3h8v8" />
+                  </svg>
+                </div>
+              </a>
+            </li>
+            <li class="services__item">
+              <a
+                class="services__row"
+                href="servicio-facturacion-gastos.html"
+                title="Facturación y gastos"
+              >
+                <div class="services__title">
+                  <span class="services__numb">03</span>
+                  <h3 class="services__name">Facturación y gastos</h3>
+                </div>
+                <p class="services__desc">
+                  Crea facturas, sube tickets y conoce en tiempo real cuánto
+                  puedes gastar.
+                </p>
+                <div class="services__meta">
+                  <span class="services__meta-text">24 / 7</span>
+                  <svg
+                    class="icon services__arrow"
+                    viewBox="0 0 16 16"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 13 13 3M5 3h8v8" />
+                  </svg>
+                </div>
+              </a>
+            </li>
+            <li class="services__item">
+              <a
+                class="services__row"
+                href="servicio-asesoria.html"
+                title="Asesoría sin jerga"
+              >
+                <div class="services__title">
+                  <span class="services__numb">04</span>
+                  <h3 class="services__name">Asesoría sin jerga</h3>
+                </div>
+                <p class="services__desc">
+                  Preguntas ilimitadas por chat. Respuestas claras, con contexto
+                  y criterio.
+                </p>
+                <div class="services__meta">
+                  <span class="services__meta-text">&lt; 4 h</span>
+                  <svg
+                    class="icon services__arrow"
+                    viewBox="0 0 16 16"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 13 13 3M5 3h8v8" />
+                  </svg>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Opinión de una clienta, como una nota pegada con cinta -->
+        <aside class="testimonial">
+          <span class="testimonial__tag">NO ROBOTS AL TELÉFONO</span>
+          <p class="testimonial__quote">
+            “Por fin entiendo qué estoy pagando y por qué.”
+          </p>
+          <small class="testimonial__author"
+            >— Marta, diseñadora independiente</small
+          >
+        </aside>
+      </section>
+
+      <!-- Pantalla 3: el alta paso a paso y el calendario fiscal -->
+      <section class="onboarding screen">
+        <div class="onboarding__header">
+          <div class="onboarding__title-group">
+            <p class="onboarding__eyebrow eyebrow eyebrow--light">
+              <span class="eyebrow__mark" aria-hidden="true">◆</span>
+              Tu alta, paso a paso
+            </p>
+            <h2 class="onboarding__title">
+              <span class="onboarding__line">Autónomo,</span>
+              <em class="onboarding__accent">pero no solo.</em>
+            </h2>
+          </div>
+          <p class="onboarding__intro">
+            Te damos de alta y te acompañamos todo el año. Tú ves el plan;
+            nosotros vigilamos las fechas, los modelos y la letra pequeña.
+          </p>
+        </div>
+
+        <div class="onboarding__grid">
+          <!-- Los tres pasos del alta; el primero, el que toca ahora -->
+          <div class="steps">
+            <ol class="steps__list">
+              <li class="steps__item steps__item--active">
+                <span class="steps__number">01</span>
+                <div class="steps__content">
+                  <small class="steps__meta">10 MINUTOS</small>
+                  <h3 class="steps__title">Cuéntanos qué haces</h3>
+                  <p class="steps__text">
+                    Un formulario sin preguntas trampa. Te recomendamos el
+                    epígrafe correcto.
+                  </p>
+                </div>
+                <span class="steps__badge">AHORA</span>
+              </li>
+              <li class="steps__item">
+                <span class="steps__number">02</span>
+                <div class="steps__content">
+                  <small class="steps__meta">24–48 HORAS</small>
+                  <h3 class="steps__title">Firmamos y presentamos</h3>
+                  <p class="steps__text">
+                    Alta en Hacienda y Seguridad Social, sin desplazamientos.
+                  </p>
+                </div>
+              </li>
+              <li class="steps__item">
+                <span class="steps__number">03</span>
+                <div class="steps__content">
+                  <small class="steps__meta">TODO EL AÑO</small>
+                  <h3 class="steps__title">Trabaja con tranquilidad</h3>
+                  <p class="steps__text">
+                    Facturas, gastos e impuestos ordenados desde el primer día.
+                  </p>
+                </div>
+              </li>
+            </ol>
+            <a
+              class="steps__button btn btn--light"
+              href="precios.html"
+              title="Quiero darme de alta"
+            >
+              <span class="btn__text">Quiero darme de alta</span>
+              <svg
+                class="icon btn__icon"
+                viewBox="0 0 16 16"
+                aria-hidden="true"
+              >
+                <path d="M2 8h12M9 3l5 5-5 5" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Tarjeta del calendario fiscal: un trimestre por fila -->
+          <div class="obligations">
+            <p class="obligations__head">
+              <span>CALENDARIO FISCAL / 2025</span>
+              <span>ES — AUTÓNOMOS</span>
+            </p>
+            <h3 class="obligations__title">Tus obligaciones, claras.</h3>
+            <ul class="obligations__list">
+              <li class="obligations__item">
+                <span class="obligations__month">ENE</span>
+                <p class="obligations__info">
+                  <strong>4T + Resúmenes</strong>
+                  <small class="obligations__forms">IVA · IRPF · 390</small>
+                </p>
+                <b class="obligations__status">✓</b>
+              </li>
+              <li class="obligations__item obligations__item--current">
+                <span class="obligations__month">ABR</span>
+                <p class="obligations__info">
+                  <strong>1er trimestre</strong>
+                  <small class="obligations__forms">IVA · IRPF</small>
+                </p>
+                <b class="obligations__status">EN CURSO</b>
+              </li>
+              <li class="obligations__item">
+                <span class="obligations__month">JUL</span>
+                <p class="obligations__info">
+                  <strong>2º trimestre</strong>
+                  <small class="obligations__forms">IVA · IRPF · Renta</small>
+                </p>
+                <b class="obligations__status">✓</b>
+              </li>
+              <li class="obligations__item">
+                <span class="obligations__month">OCT</span>
+                <p class="obligations__info">
+                  <strong>3er trimestre</strong>
+                  <small class="obligations__forms">IVA · IRPF</small>
+                </p>
+                <b class="obligations__status">✓</b>
+              </li>
+            </ul>
+            <p class="obligations__foot">
+              Avisos con tiempo. Importes calculados. Presentaciones siempre
+              revisadas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pantalla 4: ventajas, perfiles, garantías y preguntas frecuentes -->
+      <section class="benefits screen">
+        <div class="benefits__head">
+          <div>
+            <p class="benefits__eyebrow eyebrow">
+              <span class="eyebrow__mark" aria-hidden="true">◆</span>
+              Lo que cambia en tu día a día
+            </p>
+            <h2 class="benefits__title">
+              <span class="benefits__line">Menos incertidumbre.</span>
+              <em class="benefits__accent">Más negocio.</em>
+            </h2>
+          </div>
+          <p class="benefits__intro">
+            No vendemos solo modelos presentados. Te damos una visión clara de
+            tu dinero, una persona a la que preguntar y tiempo para dedicar a lo
+            que sí hace crecer tu negocio.
+          </p>
+        </div>
+
+        <!-- Tres ventajas, cada una con su cifra -->
+        <ul class="benefits__grid">
+          <li class="benefits__card">
+            <p class="benefits__card-top">
+              <span class="benefits__code">B—01</span>
+              <strong class="benefits__metric">24 / 7</strong>
+            </p>
+            <h3 class="benefits__card-title">Saber cuánto es realmente tuyo</h3>
+            <p class="benefits__card-text">
+              Separamos impuestos, gastos y beneficio para que tomes decisiones
+              sin hacer cuentas en una hoja aparte.
+            </p>
+          </li>
+          <li class="benefits__card">
+            <p class="benefits__card-top">
+              <span class="benefits__code">B—02</span>
+              <strong class="benefits__metric">0 fechas</strong>
+            </p>
+            <h3 class="benefits__card-title">No volver a perseguir plazos</h3>
+            <p class="benefits__card-text">
+              Te avisamos con tiempo, preparamos cada modelo y te explicamos el
+              importe antes de presentarlo.
+            </p>
+          </li>
+          <li class="benefits__card">
+            <p class="benefits__card-top">
+              <span class="benefits__code">B—03</span>
+              <strong class="benefits__metric">&lt; 4 h</strong>
+            </p>
+            <h3 class="benefits__card-title">Resolver dudas con una persona</h3>
+            <p class="benefits__card-text">
+              Tienes un asesor que conoce tu actividad y responde con contexto,
+              no con enlaces ni respuestas automáticas.
+            </p>
+          </li>
+        </ul>
+
+        <!-- Perfiles de cliente -->
+        <div class="profiles">
+          <div class="profiles__intro">
+            <span class="profiles__kicker">HECHO PARA NEGOCIOS REALES</span>
+            <h3 class="profiles__title">Entendemos cómo trabajas.</h3>
+            <p class="profiles__text">
+              Nos adaptamos a tu actividad, a tu volumen y a la forma en la que
+              cobras, no al revés.
+            </p>
+          </div>
+          <ul class="profiles__list">
+            <li class="profiles__item">
+              <span class="profiles__numb">01</span>
+              <strong class="profiles__name">CREATIVOS</strong>
+              <p class="profiles__desc">Diseño, foto, vídeo y contenido</p>
+            </li>
+            <li class="profiles__item">
+              <span class="profiles__numb">02</span>
+              <strong class="profiles__name">DIGITALES</strong>
+              <p class="profiles__desc">Desarrollo, producto y consultoría</p>
+            </li>
+            <li class="profiles__item">
+              <span class="profiles__numb">03</span>
+              <strong class="profiles__name">SERVICIOS</strong>
+              <p class="profiles__desc">Profesionales y pequeños despachos</p>
+            </li>
+            <li class="profiles__item">
+              <span class="profiles__numb">04</span>
+              <strong class="profiles__name">COMERCIO</strong>
+              <p class="profiles__desc">Tiendas, estudios y negocios locales</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Garantías, en una franja oscura -->
+        <ul class="guarantees">
+          <li class="guarantees__item">
+            <span class="status-dot"></span>
+            <p class="guarantees__text">
+              <strong class="guarantees__title">REVISIÓN HUMANA</strong>
+              <small class="guarantees__desc"
+                >Cada presentación pasa por un especialista fiscal.</small
+              >
+            </p>
+          </li>
+          <li class="guarantees__item">
+            <span class="status-dot"></span>
+            <p class="guarantees__text">
+              <strong class="guarantees__title">DATOS PROTEGIDOS</strong>
+              <small class="guarantees__desc"
+                >Tu documentación se almacena y comparte de forma segura.</small
+              >
+            </p>
+          </li>
+          <li class="guarantees__item">
+            <span class="status-dot"></span>
+            <p class="guarantees__text">
+              <strong class="guarantees__title">PRECIO PREVISIBLE</strong>
+              <small class="guarantees__desc"
+                >Sabes lo que pagas cada mes, sin extras inesperados.</small
+              >
+            </p>
+          </li>
+        </ul>
+
+        <!-- Preguntas frecuentes, con <details> nativo -->
+        <div class="faq faq--portada">
+          <div class="faq__header">
+            <p class="faq__eyebrow eyebrow">
+              <span class="eyebrow__mark" aria-hidden="true">◆</span>
+              Antes de empezar
+            </p>
+            <h3 class="faq__title">Preguntas normales. Respuestas directas.</h3>
+            <p class="faq__intro">
+              Si necesitas hablar de tu caso concreto, te atendemos antes de
+              contratar.
+            </p>
+            <a
+              class="faq__button btn"
+              href="contacto.html"
+              title="Cuéntanos tu caso"
+            >
+              <span class="btn__text">Cuéntanos tu caso</span>
+              <svg
+                class="icon btn__icon"
+                viewBox="0 0 16 16"
+                aria-hidden="true"
+              >
+                <path d="M2 8h12M9 3l5 5-5 5" />
+              </svg>
+            </a>
+          </div>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span class="faq__numb">01</span>
+                <span class="faq__question-text"
+                  >¿Tengo que cambiar de banco o de programa de
+                  facturación?</span
+                >
+                <span class="faq__icon" aria-hidden="true">+</span>
+              </summary>
+              <p class="faq__answer">
+                No. Puedes empezar con tus herramientas actuales. Te ayudamos a
+                importar la información y a conectar tu operativa sin
+                interrumpir el negocio.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span class="faq__numb">02</span>
+                <span class="faq__question-text"
+                  >¿Quién presenta mis impuestos?</span
+                >
+                <span class="faq__icon" aria-hidden="true">+</span>
+              </summary>
+              <p class="faq__answer">
+                Nuestro equipo fiscal prepara, revisa y presenta tus modelos.
+                Antes de hacerlo verás el cálculo y recibirás una explicación
+                clara del resultado.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span class="faq__numb">03</span>
+                <span class="faq__question-text"
+                  >¿También me ayudáis si ya soy autónomo?</span
+                >
+                <span class="faq__icon" aria-hidden="true">+</span>
+              </summary>
+              <p class="faq__answer">
+                Sí. Revisamos tu situación, recuperamos la información de tu
+                gestoría anterior y organizamos el cambio para que no pierdas
+                ningún plazo.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span class="faq__numb">04</span>
+                <span class="faq__question-text"
+                  >¿Hay permanencia o costes de alta?</span
+                >
+                <span class="faq__icon" aria-hidden="true">+</span>
+              </summary>
+              <p class="faq__answer">
+                No hay permanencia. El alta está incluida en el plan y puedes
+                cancelar cuando quieras, sin penalizaciones ni letra pequeña.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pantalla 5: la tarifa y la guía gratuita -->
+      <section class="pricing screen">
+        <div class="pricing__intro">
+          <p class="pricing__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span>
+            Precio claro, como todo lo demás
+          </p>
+          <h2 class="pricing__title">
+            <span class="pricing__line">Una tarifa.</span>
+            <em class="pricing__accent">Cero letra pequeña.</em>
+          </h2>
+        </div>
+
+        <!-- Tarjeta del plan: precio, lo que incluye y el botón -->
+        <div class="plan">
+          <span class="plan__stamp">MÁS ELEGIDO</span>
+          <div class="plan__top">
+            <div class="plan__info">
+              <span class="plan__label">PLAN AUTÓNOMO</span>
+              <p class="plan__text">
+                Todo lo que necesitas para trabajar y dormir tranquilo.
+              </p>
+            </div>
+            <p class="plan__price">
+              <strong class="plan__amount">49</strong>
+              <span class="plan__meta">
+                <span class="plan__meta-line">€ + IVA</span>
+                <span class="plan__meta-line">/ MES</span>
+              </span>
+            </p>
+          </div>
+          <ul class="plan__features">
+            <li class="plan__feature">
+              <svg class="plan__check" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="m4 9 3.2 3.2L14 5.8" />
+              </svg>
+              Alta de autónomo incluida
+            </li>
+            <li class="plan__feature">
+              <svg class="plan__check" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="m4 9 3.2 3.2L14 5.8" />
+              </svg>
+              Impuestos trimestrales y anuales
+            </li>
+            <li class="plan__feature">
+              <svg class="plan__check" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="m4 9 3.2 3.2L14 5.8" />
+              </svg>
+              Facturación y control de gastos
+            </li>
+            <li class="plan__feature">
+              <svg class="plan__check" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="m4 9 3.2 3.2L14 5.8" />
+              </svg>
+              Asesor fiscal asignado
+            </li>
+            <li class="plan__feature">
+              <svg class="plan__check" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="m4 9 3.2 3.2L14 5.8" />
+              </svg>
+              Consultas ilimitadas
+            </li>
+            <li class="plan__feature">
+              <svg class="plan__check" viewBox="0 0 18 18" aria-hidden="true">
+                <path d="m4 9 3.2 3.2L14 5.8" />
+              </svg>
+              Sin permanencia
+            </li>
+          </ul>
+          <a
+            class="plan__button btn"
+            href="contacto.html"
+            title="Probar 30 días gratis"
+          >
+            <span class="btn__text">Probar 30 días gratis</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+          <small class="plan__note">Sin tarjeta. Cancela cuando quieras.</small>
+        </div>
+
+        <!-- Recurso gratuito: la guía para hacerse autónomo -->
+        <div class="resource">
+          <span class="resource__index">R—01</span>
+          <div class="resource__content">
+            <small class="resource__tag">RECURSO GRATUITO</small>
+            <h3 class="resource__title">
+              La guía honesta para hacerse autónomo en España.
+            </h3>
+          </div>
+          <a
+            class="resource__link"
+            href="servicio-alta-autonomo.html"
+            title="Alta de autónomo"
+            aria-label="Alta de autónomo"
+          >
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M3 13 13 3M5 3h8v8" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie: lema, enlaces por secciones y datos de la empresa -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__pitch">
+          <a
+            class="footer__logo logo logo--light"
+            href="index.html"
+            title="Tax Without Drama, inicio"
+            aria-label="Tax Without Drama, inicio"
+          >
+            <span class="logo__mark" aria-hidden="true">T/</span>
+            <span class="logo__text">
+              <span class="logo__line">Tax without</span>
+              <span class="logo__line">drama</span>
+            </span>
+          </a>
+          <p class="footer__tagline">
+            Los impuestos son inevitables. El drama no.
+          </p>
+          <a
+            class="footer__cta btn btn--light btn--small"
+            href="contacto.html"
+            title="Hablemos"
+          >
+            <span class="btn__text">Hablemos</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+        <!-- Enlaces del pie: producto -->
+        <nav class="footer__col" aria-labelledby="pie-producto">
+          <h2 class="footer__title" id="pie-producto">Producto</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="servicios.html" title="Servicios"
+                >Servicios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="servicio-alta-autonomo.html"
+                title="Alta de autónomo"
+                >Alta de autónomo</a
+              >
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="precios.html" title="Precios"
+                >Precios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="pequenos-negocios.html"
+                title="Para pequeños negocios"
+                >Para pequeños negocios</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- Pie: aprende, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-aprende">Aprende</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Guías fiscales</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Calendario fiscal</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Diccionario sin jerga</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Historias reales</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Pie: legal, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-legal">Legal</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Privacidad</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Cookies</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Términos</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Contacto</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Tax Without Drama, S.L.</p>
+        <p class="footer__place">Hecho en Barcelona / Para toda España</p>
+        <p class="footer__social">
+          <span class="footer__social-item">Instagram ↗</span>
+          <span class="footer__social-item">LinkedIn ↗</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
