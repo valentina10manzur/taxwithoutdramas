@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Creativos | Tax Without Drama</title>
+    <meta
+      name="description"
+      content="Diseñadores, fotógrafos, realizadores y creadores con proyectos, anticipos y gastos de producción."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Tax Without Drama" />
+    <meta property="og:title" content="Creativos | Tax Without Drama" />
+    <meta
+      property="og:description"
+      content="Diseñadores, fotógrafos, realizadores y creadores con proyectos, anticipos y gastos de producción."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/servicios.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <!-- Cabecera: logo, menú principal y acceso al área de clientes -->
+    <header class="header">
+      <a
+        class="header__logo logo"
+        href="index.html"
+        title="Tax Without Drama, inicio"
+        aria-label="Tax Without Drama, inicio"
+      >
+        <span class="logo__mark" aria-hidden="true">T/</span>
+        <span class="logo__text">
+          <span class="logo__line">Tax without</span>
+          <span class="logo__line">drama</span>
+        </span>
+      </a>
+      <button
+        class="header__toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menú"
+      >
+        <span class="header__toggle-icon" aria-hidden="true">
+          <span class="header__toggle-line"></span>
+          <span class="header__toggle-line"></span>
+        </span>
+      </button>
+      <!-- Menú principal; en móvil lo abre el botón de la cabecera -->
+      <nav
+        class="header__nav"
+        id="menu-principal"
+        aria-label="Navegación principal"
+      >
+        <ul class="header__list">
+          <li class="header__item">
+            <a class="header__link" href="servicios.html" title="Servicios"
+              >Servicios</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="ser-autonomo.html"
+              title="Ser autónomo"
+              >Ser autónomo</a
+            >
+          </li>
+          <li class="header__item">
+            <a
+              class="header__link"
+              href="como-ayudamos.html"
+              aria-current="page"
+              title="Cómo ayudamos"
+              >Cómo ayudamos</a
+            >
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="precios.html" title="Precios"
+              >Precios</a
+            >
+          </li>
+          <li class="header__item header__item--login">
+            <a class="header__link" href="acceder.html" title="Acceder"
+              >Acceder</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <a class="header__login" href="acceder.html" title="Acceder">
+        Acceder <span class="header__login-arrow" aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <!-- Contenido de la página -->
+    <main>
+      <!-- Migas de pan -->
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item">
+            <a class="breadcrumbs__link" href="index.html" title="Inicio"
+              >Inicio</a
+            >
+          </li>
+          <li class="breadcrumbs__item">Cómo ayudamos</li>
+          <li class="breadcrumbs__item" aria-current="page">Creativos</li>
+        </ol>
+      </nav>
+
+      <!-- Cabecera de la página: etiqueta, título y entradilla -->
+      <section class="hero">
+        <div class="hero__content">
+          <p class="hero__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span> Fiscalidad
+            para Creativos
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__line">Creativos.</span>
+            <em class="hero__accent">Que las ideas paguen las facturas.</em>
+          </h1>
+        </div>
+        <p class="hero__subtitle">
+          Diseñadores, fotógrafos, realizadores y creadores con proyectos,
+          anticipos y gastos de producción.
+        </p>
+      </section>
+
+      <!-- Sección 01: gastos habituales -->
+      <section class="guide">
+        <span class="guide__numb">01</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Gastos habituales</h2>
+          <p class="guide__intro">
+            Estos son algunos gastos frecuentes. La deducción final depende de
+            su relación y justificación.
+          </p>
+          <ul class="guide__checklist">
+            <li class="guide__check">Adobe y software creativo</li>
+            <li class="guide__check">Cámara, ordenador y equipo</li>
+            <li class="guide__check">Atrezzo y producción</li>
+            <li class="guide__check">Portfolio, web y coworking</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sección 02: el epígrafe -->
+      <section class="guide">
+        <span class="guide__numb">02</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Epígrafe habitual</h2>
+          <p class="guide__intro">
+            Los epígrafes varían entre servicios de diseño, fotografía,
+            producción y actividades artísticas.
+          </p>
+        </div>
+        <p class="guide__aside">
+          Lo revisamos según lo que haces, no solo según el nombre de tu
+          profesión.
+        </p>
+      </section>
+
+      <!-- Sección 03: dudas del sector -->
+      <section class="guide">
+        <span class="guide__numb">03</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Dudas del sector</h2>
+          <p class="guide__intro">Preguntas que resolvemos a menudo.</p>
+          <ul class="guide__checklist">
+            <li class="guide__check">¿Puedo deducir una cámara?</li>
+            <li class="guide__check">¿Cómo facturo una cesión de derechos?</li>
+            <li class="guide__check">¿Lleva IVA un cliente extranjero?</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sección 04: un caso real -->
+      <section class="guide">
+        <span class="guide__numb">04</span>
+        <div class="guide__body">
+          <h2 class="guide__title">Un caso real</h2>
+          <p class="guide__intro">
+            Marta pasó de guardar tickets en una caja a conocer la rentabilidad
+            de cada proyecto antes de aceptar el siguiente.
+          </p>
+        </div>
+      </section>
+
+      <!-- Preguntas frecuentes, con <details> nativo -->
+      <section class="faq">
+        <div class="faq__header">
+          <p class="faq__eyebrow eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true">◆</span> Preguntas
+            frecuentes
+          </p>
+          <h2 class="faq__title">Lo importante, explicado normal.</h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">01</span>
+              <span class="faq__question-text"
+                >¿Puedo cambiar desde otra gestoría?</span
+              >
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              Sí. Coordinamos el traspaso, revisamos lo presentado y recuperamos
+              la información necesaria sin que pierdas ningún plazo.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              <span class="faq__numb">02</span>
+              <span class="faq__question-text">¿Hay permanencia?</span>
+              <span class="faq__icon" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">
+              No. Puedes cancelar cuando quieras y te entregaremos toda tu
+              documentación ordenada.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Llamada final: hablar con un asesor -->
+      <section class="cta-banner">
+        <p class="cta-banner__eyebrow">¿Tu caso es distinto?</p>
+        <h2 class="cta-banner__title">
+          Cuéntanos tu caso. <em class="cta-banner__accent">Te escuchamos.</em>
+        </h2>
+        <a
+          class="cta-banner__button btn btn--light"
+          href="contacto.html"
+          title="Hablar con un asesor"
+          ><span class="btn__text">Hablar con un asesor</span>
+          <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2 8h12M9 3l5 5-5 5" /></svg
+        ></a>
+      </section>
+
+      <!-- Siguiente página -->
+      <a class="next-step" href="como-ayudamos.html" title="Volver a perfiles">
+        <span class="next-step__label">Siguiente página</span>
+        <span class="next-step__title">Volver a perfiles</span>
+        <svg
+          class="icon next-step__arrow"
+          viewBox="0 0 16 16"
+          aria-hidden="true"
+        >
+          <path d="M3 13 13 3M5 3h8v8" />
+        </svg>
+      </a>
+    </main>
+
+    <!-- Pie: lema, enlaces por secciones y datos de la empresa -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__pitch">
+          <a
+            class="footer__logo logo logo--light"
+            href="index.html"
+            title="Tax Without Drama, inicio"
+            aria-label="Tax Without Drama, inicio"
+          >
+            <span class="logo__mark" aria-hidden="true">T/</span>
+            <span class="logo__text">
+              <span class="logo__line">Tax without</span>
+              <span class="logo__line">drama</span>
+            </span>
+          </a>
+          <p class="footer__tagline">
+            Los impuestos son inevitables. El drama no.
+          </p>
+          <a
+            class="footer__cta btn btn--light btn--small"
+            href="contacto.html"
+            title="Hablemos"
+          >
+            <span class="btn__text">Hablemos</span>
+            <svg class="icon btn__icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+        <!-- Enlaces del pie: producto -->
+        <nav class="footer__col" aria-labelledby="pie-producto">
+          <h2 class="footer__title" id="pie-producto">Producto</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="servicios.html" title="Servicios"
+                >Servicios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="servicio-alta-autonomo.html"
+                title="Alta de autónomo"
+                >Alta de autónomo</a
+              >
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="precios.html" title="Precios"
+                >Precios</a
+              >
+            </li>
+            <li class="footer__item">
+              <a
+                class="footer__link"
+                href="pequenos-negocios.html"
+                title="Para pequeños negocios"
+                >Para pequeños negocios</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- Pie: aprende, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-aprende">Aprende</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Guías fiscales</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Calendario fiscal</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Diccionario sin jerga</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Historias reales</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Pie: legal, solo texto -->
+        <div class="footer__col">
+          <h2 class="footer__title" id="pie-legal">Legal</h2>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <span class="footer__text">Privacidad</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Cookies</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Términos</span>
+            </li>
+            <li class="footer__item">
+              <span class="footer__text">Contacto</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Tax Without Drama, S.L.</p>
+        <p class="footer__place">Hecho en Barcelona / Para toda España</p>
+        <p class="footer__social">
+          <span class="footer__social-item">Instagram ↗</span>
+          <span class="footer__social-item">LinkedIn ↗</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

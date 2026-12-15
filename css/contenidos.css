@@ -1,0 +1,272 @@
+/* Precios y pequeños negocios */
+
+/* Tarifa */
+.pricing {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  column-gap: 7.8%;
+  row-gap: clamp(1.25rem, 7vw, 6.3rem);
+  padding: 6.75rem var(--gutter);
+  border-bottom: var(--border);
+}
+
+/* Tarjeta del plan */
+.pricing__card {
+  position: relative;
+  padding: clamp(1.75rem, 4vw, 3.125rem);
+  background: var(--paper-dark);
+  border: var(--border);
+}
+
+.pricing__card-badge {
+  position: absolute;
+  top: -1rem;
+  right: 1.75rem;
+  padding: 0.5625rem 0.8125rem;
+  color: var(--paper);
+  background: var(--wine);
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transform: rotate(2deg);
+}
+
+.pricing__card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 2.1875rem;
+  border-bottom: var(--border);
+}
+
+.pricing__card-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.5rem;
+  text-transform: uppercase;
+}
+
+.pricing__card-desc {
+  max-width: 16.25rem;
+  margin-top: 0.75rem;
+  color: var(--muted-on-dark-paper);
+  font-size: 0.75rem;
+}
+
+/* Precio */
+.pricing__card-amount {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.625rem;
+}
+
+.pricing__price {
+  font-family: var(--font-display);
+  font-size: clamp(4.125rem, 7vw, 7rem);
+  font-weight: 500;
+  letter-spacing: -0.08em;
+  line-height: 0.7;
+}
+
+.pricing__period {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.pricing__period-line {
+  display: block;
+}
+
+.pricing__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1.25rem;
+  margin: 1.5625rem 0 2.1875rem;
+}
+
+.pricing__feature {
+  padding: 0.8125rem 0;
+}
+
+.pricing__cta {
+  width: 100%;
+}
+
+/* Detalle del plan */
+.pricing__details {
+  align-self: center;
+}
+
+.pricing__details-title {
+  max-width: 51.25rem;
+  margin-bottom: 1.625rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.5vw, 4.25rem);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+
+.pricing__details-list {
+  margin-top: 2.1875rem;
+  border-top: var(--border);
+}
+
+.pricing__details-item {
+  padding: 1rem 0.625rem 1rem 0;
+}
+
+.pricing__feature,
+.pricing__details-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: var(--border-soft);
+  font-size: 0.75rem;
+}
+
+.pricing__feature::before,
+.pricing__details-item::before {
+  content: "";
+  flex: none;
+  width: 0.375rem;
+  height: 0.6875rem;
+  margin: 0 0.3125rem 0.1875rem 0.375rem;
+  border-right: 0.1rem solid var(--wine);
+  border-bottom: 0.1rem solid var(--wine);
+  transform: rotate(45deg);
+}
+
+/* Comparativa */
+.comparison {
+  padding: 6.75rem var(--gutter);
+  border-bottom: var(--border);
+}
+
+.comparison__title {
+  max-width: 51.25rem;
+  margin: 1.75rem 0 1.625rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 5vw, 4.75rem);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+
+.comparison__scroll {
+  margin-top: 1.75rem;
+  overflow-x: auto;
+}
+
+.comparison__scroll:focus-visible {
+  outline: 0.125rem solid var(--wine);
+  outline-offset: 0.25rem;
+}
+
+.comparison__table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: var(--border);
+}
+
+.comparison__row {
+  height: 3.625rem;
+  border-bottom: var(--border-soft);
+}
+
+.comparison__cell {
+  width: 23.8%;
+  padding-right: 0.9375rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-align: left;
+}
+
+.comparison__cell:first-child {
+  width: 28.6%;
+}
+
+.comparison__row--head .comparison__cell {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Condiciones */
+.terms {
+  padding: 0 var(--gutter) 6.75rem;
+}
+
+.terms__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.terms__card {
+  min-height: 17.5rem;
+  padding: 1.75rem;
+  border: var(--border);
+}
+
+.terms__card + .terms__card {
+  border-left: 0;
+}
+
+.terms__numb {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+}
+
+.terms__title {
+  margin: 4.5rem 0 0.9375rem;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+}
+
+.terms__desc {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+
+/* Tableta estrecha */
+@media (max-width: 900px) {
+  .pricing {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Móvil */
+@media (max-width: 720px) {
+  .pricing__card-header {
+    flex-direction: column;
+    gap: 2.1875rem;
+  }
+
+  .pricing__features {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison__table {
+    min-width: 42.5rem;
+  }
+
+  .terms__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .terms__card + .terms__card {
+    border-top: 0;
+    border-left: var(--border);
+  }
+
+}
