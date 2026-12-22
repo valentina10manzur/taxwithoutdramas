@@ -27,7 +27,7 @@
   }
 
   boton.addEventListener("click", function () {
-    cambiarMenu(boton.getAttribute("aria-expanded") !== true);
+    cambiarMenu(boton.getAttribute("aria-expanded") !== "true");
   });
 
   document.addEventListener("keydown", function (evento) {
