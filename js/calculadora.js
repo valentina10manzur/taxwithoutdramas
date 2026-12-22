@@ -38,9 +38,8 @@
     return 440;
   }
 
-  const ingresos = Number(campoIngresos.value) || 0;
-
   function actualizarResultados() {
+    const ingresos = Number(campoIngresos.value) || 0;
     const cuota = calcularCuota(ingresos);
     const irpf = Math.round(Math.max(0, ingresos - cuota) * 0.15);
     const neto = ingresos - cuota - irpf;
