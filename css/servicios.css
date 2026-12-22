@@ -23,7 +23,7 @@
 /* Trimestres */
 .timeline__note {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 .timeline__step--current {
@@ -63,7 +63,7 @@
 
 .ticket__meta {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 /* Conversación */
@@ -102,7 +102,7 @@
   color: var(--paper);
   background: var(--wine);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   transform: rotate(-1deg);
@@ -131,7 +131,7 @@
 
 .guide__table-header .guide__cell {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
 }
@@ -177,7 +177,7 @@ section.calculator {
 
 .calculator__label {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -221,7 +221,7 @@ section.calculator {
   display: block;
   margin-top: 1.125rem;
   color: var(--muted);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
 }
 
 /* Perfiles */
@@ -252,7 +252,7 @@ section.calculator {
 
 .profiles__numb {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 .profiles__name {

@@ -26,7 +26,7 @@
   color: var(--paper);
   background: var(--wine);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   transform: rotate(2deg);
@@ -42,7 +42,7 @@
 
 .pricing__card-eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   line-height: 1.5rem;
@@ -73,7 +73,7 @@
 
 .pricing__period {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   line-height: 1.5;
   text-transform: uppercase;
 }
@@ -193,7 +193,7 @@
 
 .comparison__row--head .comparison__cell {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -221,7 +221,7 @@
 
 .terms__numb {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 .terms__title {

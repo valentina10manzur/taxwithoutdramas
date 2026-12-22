@@ -123,7 +123,7 @@
   gap: 0.75rem;
   margin-top: 3.375rem;
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.75rem;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
@@ -154,7 +154,7 @@
   border-top: var(--border-soft);
   border-bottom: var(--border-soft);
   font-family: var(--font-mono);
-  font-size: 0.4375rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -335,7 +335,7 @@
 .dashboard__figure,
 .dashboard__small {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
 }
 
@@ -367,7 +367,7 @@
 
 .dashboard__note {
   color: var(--on-wine-note);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 
 .dashboard__figures {
@@ -400,14 +400,14 @@
 .dashboard__status {
   color: var(--ok-text);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
 }
 
 .dashboard__row {
   padding: 0.5rem 0;
   border-top: var(--border-soft);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 
 .dashboard__progress {
@@ -453,12 +453,12 @@
 .receipt__text {
   display: flex;
   flex-direction: column;
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 
 .receipt__detail {
   font-family: var(--font-mono);
-  font-size: 0.4375rem;
+  font-size: 0.75rem;
 }
 
 /* Servicios */
@@ -541,7 +541,7 @@
 }
 
 .testimonial__author {
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -553,7 +553,7 @@
   padding: 0.4375rem 1rem;
   color: var(--ink);
   background: var(--tape);
-  font-size: 0.4375rem;
+  font-size: 0.75rem;
   transform: rotate(-4deg);
 }
 
@@ -632,7 +632,7 @@
 .steps__meta,
 .steps__badge {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
 }
 
@@ -681,7 +681,7 @@
   padding-bottom: 0.9375rem;
   border-bottom: var(--border);
   font-family: var(--font-mono);
-  font-size: 0.4375rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
 }
 
@@ -703,7 +703,7 @@
 .obligations__month,
 .obligations__status {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 .obligations__info {
@@ -736,7 +736,7 @@
   padding-top: 1rem;
   border-top: var(--border);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   line-height: 1.6;
   text-transform: uppercase;
 }
@@ -834,7 +834,7 @@
 
 .profiles__kicker {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -872,7 +872,7 @@
 
 .profiles__numb {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 .profiles__name {
@@ -916,14 +916,14 @@
 
 .guarantees__title {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
 }
 
 .guarantees__desc {
   max-width: 18.75rem;
   color: var(--on-ink-small);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 
@@ -983,7 +983,7 @@
   color: var(--light);
   background: var(--wine);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   transform: rotate(2deg);
 }
@@ -998,7 +998,7 @@
 
 .plan__label {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -1026,7 +1026,7 @@
 
 .plan__meta {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   line-height: 1.5;
 }
 
@@ -1068,7 +1068,7 @@
   margin-top: 0.75rem;
   color: var(--muted-on-dark-paper);
   font-family: var(--font-mono);
-  font-size: 0.4375rem;
+  font-size: 0.875rem;
   text-align: center;
   text-transform: uppercase;
 }
@@ -1088,12 +1088,12 @@
 
 .resource__index {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 
 .resource__tag {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
@@ -1131,7 +1131,7 @@
 
 .contact__kicker {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
 }
 
 .contact__title,

@@ -193,7 +193,7 @@ textarea:focus-visible {
 .header__login {
   justify-self: end;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -308,7 +308,7 @@ textarea:focus-visible {
   gap: 0.625rem;
   color: var(--wine);
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   line-height: 1.4;
@@ -329,7 +329,7 @@ textarea:focus-visible {
   border-bottom: var(--border);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -409,7 +409,7 @@ textarea:focus-visible {
 .guide__numb,
 .guide__aside {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -491,7 +491,7 @@ textarea:focus-visible {
 
 .timeline__time {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -514,7 +514,7 @@ textarea:focus-visible {
 .services__table-header {
   padding: 0.75rem 0;
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -537,7 +537,7 @@ textarea:focus-visible {
 
 .services__numb {
   font-family: var(--font-mono);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 
 .services__name {
@@ -563,7 +563,7 @@ textarea:focus-visible {
   align-items: center;
   justify-content: space-between;
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
 }
@@ -615,7 +615,7 @@ textarea:focus-visible {
 
 .faq__numb {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0;
 }
@@ -653,7 +653,7 @@ textarea:focus-visible {
 .cta-banner__eyebrow {
   align-self: start;
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -686,7 +686,7 @@ textarea:focus-visible {
 
 .next-step__label {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -713,7 +713,7 @@ textarea:focus-visible {
 .preview-card__note {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
 }
 
@@ -767,7 +767,7 @@ textarea:focus-visible {
 
 .form__label {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -791,7 +791,7 @@ textarea:focus-visible {
 .form__error,
 .form__note {
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.875rem;
   letter-spacing: 0.08em;
 }
 
@@ -849,7 +849,7 @@ textarea:focus-visible {
   margin-bottom: 0.5625rem;
   color: var(--footer-text);
   font-family: var(--font-mono);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -870,7 +870,7 @@ textarea:focus-visible {
   border-top: 0.0625rem solid var(--footer-line);
   color: var(--footer-text);
   font-family: var(--font-mono);
-  font-size: 0.4375rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
