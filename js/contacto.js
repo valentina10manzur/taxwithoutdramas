@@ -5,19 +5,21 @@
         // SI todo está bien, HIDE .contact__form y SHOW .contact-success
 // Cuando escribo en un campo, después del primer SUBMIT
         // REVISA solo ese campo
-// Sin JS valida el navegador con required y type="email"
+// Sin JS valida el navegador con required
 
 (function () {
   "use strict";
 
   // La sección contiene el formulario y el aviso
   const contacto = document.querySelector(".contact");
+  // Si no está la sección, el script no sigue
   if (!contacto) {
     return;
   }
 
   const formulario = contacto.querySelector(".contact__form");
   const aviso = contacto.querySelector(".contact-success");
+  // Si falta el formulario o el aviso, el script no sigue
   if (!formulario || !aviso) {
     return;
   }
@@ -34,13 +36,17 @@
   function comprobarCampo(campo) {
     const idMensaje = campo.id + "-error";
     const mensaje = formulario.querySelector("#" + idMensaje);
+    // Es válido si no está vacío y el navegador lo da por bueno
     const isValido = campo.value.trim() !== "" && campo.checkValidity();
+    // Avisa a los lectores de pantalla de si hay error
     campo.setAttribute("aria-invalid", String(!isValido));
+    // Une el campo con su mensaje solo cuando hay error
     if (isValido) {
       campo.removeAttribute("aria-describedby");
     } else {
       campo.setAttribute("aria-describedby", idMensaje);
     }
+    // Oculta el mensaje si el campo es válido y lo muestra si no
     if (mensaje) {
       mensaje.hidden = isValido;
     }
@@ -60,13 +66,16 @@
 
   // Al enviar, revisa los campos y muestra el aviso si están bien
   function submitHandler(evento) {
+    // Evita que se recargue la página
     evento.preventDefault();
     isIntentado = true;
     const campoConError = primerCampoConError();
+    // Si hay un error, lleva el foco a ese campo y no sigue
     if (campoConError) {
       campoConError.focus();
       return;
     }
+    // Oculta el formulario y muestra el aviso
     formulario.hidden = true;
     aviso.hidden = false;
     aviso.focus();
