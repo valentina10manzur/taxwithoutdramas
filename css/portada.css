@@ -99,6 +99,7 @@
   line-height: 1.45;
 }
 
+/* Botón y enlace principales */
 .hero__actions {
   display: flex;
   align-items: center;
@@ -145,6 +146,7 @@
   font-size: 0.4375rem;
 }
 
+/* Lista de servicios en columnas */
 .hero__services {
   display: grid;
   grid-template-columns: 1.25fr repeat(3, 1fr);
@@ -183,6 +185,7 @@
   background-size: 2.125rem 2.125rem;
 }
 
+/* Rayas verticales suaves sobre el fondo */
 .hero__media::before {
   content: "";
   position: absolute;
@@ -349,6 +352,7 @@
   border: var(--border);
 }
 
+/* Saldo sobre fondo vino */
 .dashboard__balance {
   margin: 1.75rem 0 0.75rem;
   padding: 1.25rem;
@@ -410,6 +414,7 @@
   font-size: 0.75rem;
 }
 
+/* Barra de progreso */
 .dashboard__progress {
   display: block;
   height: 0.3125rem;
@@ -546,6 +551,7 @@
   text-transform: uppercase;
 }
 
+/* Etiqueta girada, como un trozo de cinta */
 .testimonial__tag {
   position: absolute;
   top: -0.8125rem;
@@ -618,6 +624,7 @@
   border-bottom: 0.0625rem solid var(--on-ink-line);
 }
 
+/* Línea que marca el paso activo */
 .steps__item--active::before {
   content: "";
   position: absolute;
@@ -717,6 +724,7 @@
   color: var(--muted);
 }
 
+/* Fila del periodo actual */
 .obligations__item--current {
   margin: 0 -0.75rem;
   padding: 0 0.75rem;
@@ -779,6 +787,7 @@
   border-left: var(--border);
 }
 
+/* La tarjeta del centro lleva un fondo más oscuro */
 .benefits__card:nth-child(2) {
   background: var(--paper-dark);
 }
@@ -975,6 +984,7 @@
   background: var(--paper-dark);
 }
 
+/* Etiqueta girada en la esquina del plan */
 .plan__stamp {
   position: absolute;
   top: -1rem;
@@ -1034,6 +1044,7 @@
   display: block;
 }
 
+/* Lo que incluye el plan, en dos columnas */
 .plan__features {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1156,6 +1167,7 @@
   line-height: 1.6;
 }
 
+/* Aviso de mensaje recibido */
 .contact-success {
   align-self: start;
   padding: clamp(1.875rem, 5vw, 4.375rem);
@@ -1426,6 +1438,7 @@
   display: inline-block;
 }
 
+/* Columna de la derecha */
 .login__aside {
   display: flex;
   align-items: center;

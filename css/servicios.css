@@ -26,6 +26,7 @@
   font-size: 0.75rem;
 }
 
+/* Trimestre destacado */
 .timeline__step--current {
   color: var(--paper);
   background: var(--wine);
@@ -87,6 +88,7 @@
   line-height: 1.45;
 }
 
+/* Respuesta: a la derecha y en color vino */
 .chat__message--reply {
   align-self: flex-end;
   color: var(--paper);
@@ -168,6 +170,7 @@ section.calculator {
   line-height: 1.6;
 }
 
+/* Panel con el campo y los resultados */
 .calculator__panel {
   padding: clamp(1.5625rem, 4vw, 3.125rem);
   color: var(--ink);
@@ -189,6 +192,7 @@ section.calculator {
   border-bottom: var(--border);
 }
 
+/* Campo de ingresos, con números grandes */
 .calculator__input {
   width: 100%;
   min-width: 0;
@@ -212,6 +216,7 @@ section.calculator {
   font-size: 0.8125rem;
 }
 
+/* Resultado neto destacado */
 .calculator__result--net {
   color: var(--wine);
   font-size: 1.0625rem;

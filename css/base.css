@@ -2,6 +2,7 @@
 
 /* Variables */
 :root {
+  /* Colores */
   --paper: #f2f0e9;
   --paper-dark: #e4e1d8;
   --ink: #151515;
@@ -21,11 +22,13 @@
   --header-backdrop: rgba(242, 240, 233, 0.9);
   --paper-translucent: rgba(242, 240, 233, 0.25);
 
+  /* Tipografías */
   --font-display: "Space Grotesk", Arial, sans-serif;
   --font-body: "DM Sans", Arial, sans-serif;
   --font-mono: "Space Mono", "Courier New", monospace;
   --font-serif: Georgia, "Times New Roman", serif;
 
+  /* Bordes y medidas */
   --border: 0.0625rem solid var(--ink);
   --border-soft: 0.0625rem solid var(--line);
   --gutter: 5%;
@@ -42,12 +45,14 @@
   border: 0 solid;
 }
 
+/* Desplazamiento suave, sin que la cabecera tape las secciones */
 html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--header-height);
   -webkit-text-size-adjust: 100%;
 }
 
+/* Fondo de papel con puntos y texto general */
 body {
   min-width: 20rem;
   color: var(--ink);
@@ -82,6 +87,7 @@ picture {
   vertical-align: middle;
 }
 
+/* Las imágenes mantienen su proporción */
 img {
   height: auto;
 }
@@ -118,6 +124,7 @@ textarea:focus-visible {
   outline-offset: 0.25rem;
 }
 
+/* Foco claro sobre fondos oscuros */
 .footer__logo:focus-visible,
 .footer__link:focus-visible,
 .btn--light:focus-visible {
@@ -170,6 +177,7 @@ textarea:focus-visible {
   position: relative;
 }
 
+/* Línea bajo el enlace, oculta al principio */
 .header__link::after,
 .footer__link::after {
   content: "";
@@ -183,6 +191,7 @@ textarea:focus-visible {
   transform-origin: right;
 }
 
+/* La línea aparece al pasar el ratón y en la página actual */
 .header__link:hover::after,
 .footer__link:hover::after,
 .header__link[aria-current="page"]::after {
@@ -224,6 +233,7 @@ textarea:focus-visible {
   background: var(--ink);
 }
 
+/* Con el menú abierto, las dos líneas forman una X */
 .header__toggle.is-open .header__toggle-line:first-child {
   transform: translateY(0.21875rem) rotate(45deg);
 }
@@ -280,12 +290,14 @@ textarea:focus-visible {
   font-weight: 600;
 }
 
+/* Al pasar el ratón se invierte el color y sube un poco */
 .btn:hover {
   color: var(--wine);
   background: transparent;
   transform: translateY(-0.125rem);
 }
 
+/* Botón claro para fondos oscuros */
 .btn--light {
   color: var(--ink);
   background: var(--paper);
@@ -345,6 +357,7 @@ textarea:focus-visible {
   gap: 0.625rem;
 }
 
+/* Barra que separa cada enlace */
 .breadcrumbs__item + .breadcrumbs__item::before {
   content: "/";
 }
@@ -431,6 +444,7 @@ textarea:focus-visible {
   line-height: 1.65;
 }
 
+/* Nota lateral, un poco girada */
 .guide__aside {
   align-self: end;
   padding: 1.125rem;
@@ -458,6 +472,7 @@ textarea:focus-visible {
   font-size: 0.75rem;
 }
 
+/* Check hecho con dos bordes girados */
 .guide__check::before {
   content: "";
   flex: none;
@@ -524,6 +539,7 @@ textarea:focus-visible {
   border-top: var(--border-soft);
 }
 
+/* Resalta la fila al pasar el ratón */
 .services__row:hover {
   padding: 0 1.125rem;
   background: var(--paper-dark);
@@ -609,6 +625,7 @@ textarea:focus-visible {
   list-style: none;
 }
 
+/* Quita la flecha del navegador */
 .faq__question::-webkit-details-marker {
   display: none;
 }
@@ -626,6 +643,7 @@ textarea:focus-visible {
   font-weight: 400;
 }
 
+/* Con la pregunta abierta, el + gira y parece una X */
 .faq__item[open] .faq__icon {
   transform: rotate(45deg);
 }
@@ -754,6 +772,7 @@ textarea:focus-visible {
   border: var(--border);
 }
 
+/* Oculta el formulario cuando ya se ha enviado */
 .form[hidden] {
   display: none;
 }
@@ -949,6 +968,7 @@ textarea:focus-visible {
     display: block;
   }
 
+  /* El menú empieza escondido encima de la pantalla */
   .js .header__nav {
     position: absolute;
     top: calc(100% + 0.0625rem);
@@ -961,6 +981,7 @@ textarea:focus-visible {
     transform: translateY(-140%);
   }
 
+  /* Al abrirlo, baja y se ve */
   .js .header__nav.is-open {
     visibility: visible;
     transform: translateY(0);
