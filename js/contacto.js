@@ -10,46 +10,58 @@
 (function () {
   "use strict";
 
-  const formulario = document.querySelector(".contact__form");
-  const aviso = document.querySelector(".contact-success");
+  // La sección contiene el formulario y el aviso
+  const contacto = document.querySelector(".contact");
+  if (!contacto) {
+    return;
+  }
+
+  const formulario = contacto.querySelector(".contact__form");
+  const aviso = contacto.querySelector(".contact-success");
   if (!formulario || !aviso) {
     return;
   }
 
+  // Campos obligatorios
   const campos = formulario.querySelectorAll("[required]");
-  const intentado = false;
+  // Indica si ya se ha intentado enviar el formulario
+  let isIntentado = false;
 
+  // Desactiva la validación del navegador para usar la nuestra
   formulario.noValidate = true;
 
+  // Revisa un campo y muestra u oculta su error
   function comprobarCampo(campo) {
     const idMensaje = campo.id + "-error";
-    const mensaje = document.getElementById(idMensaje);
-    const valido = campo.value.trim() !== "" && campo.checkValidity();
-    campo.setAttribute("aria-invalid", String(!valido));
-    if (valido) {
+    const mensaje = formulario.querySelector("#" + idMensaje);
+    const isValido = campo.value.trim() !== "" && campo.checkValidity();
+    campo.setAttribute("aria-invalid", String(!isValido));
+    if (isValido) {
       campo.removeAttribute("aria-describedby");
     } else {
       campo.setAttribute("aria-describedby", idMensaje);
     }
     if (mensaje) {
-      mensaje.hidden = valido;
+      mensaje.hidden = isValido;
     }
-    return valido;
+    return isValido;
   }
 
+  // Revisa todos los campos y devuelve el primero con error
   function primerCampoConError() {
     let primero = null;
-    for (const campo of campos) {
+    campos.forEach(function (campo) {
       if (!comprobarCampo(campo) && !primero) {
         primero = campo;
       }
-    }
+    });
     return primero;
   }
 
-  formulario.addEventListener("submit", function (evento) {
+  // Al enviar, revisa los campos y muestra el aviso si están bien
+  function submitHandler(evento) {
     evento.preventDefault();
-    intentado = true;
+    isIntentado = true;
     const campoConError = primerCampoConError();
     if (campoConError) {
       campoConError.focus();
@@ -58,11 +70,16 @@
     formulario.hidden = true;
     aviso.hidden = false;
     aviso.focus();
-  });
+  }
 
-  formulario.addEventListener("input", function (evento) {
-    if (intentado && evento.target.required) {
+  // Al escribir, vuelve a revisar ese campo
+  function inputHandler(evento) {
+    if (isIntentado && evento.target.required) {
       comprobarCampo(evento.target);
     }
-  });
+  }
+
+  // Eventos
+  formulario.addEventListener("submit", submitHandler);
+  formulario.addEventListener("input", inputHandler);
 })();

@@ -11,14 +11,22 @@
 (function () {
   "use strict";
 
-  const boton = document.querySelector(".header__toggle");
-  const menu = document.getElementById("menu-principal");
+  // La cabecera contiene el botón y el menú
+  const cabecera = document.querySelector(".header");
+  if (!cabecera) {
+    return;
+  }
+
+  const boton = cabecera.querySelector(".header__toggle");
+  const menu = cabecera.querySelector("#menu-principal");
   if (!boton || !menu) {
     return;
   }
 
+  // Avisa al CSS de que hay JavaScript
   document.documentElement.classList.add("js");
 
+  // Abre o cierra el menú y actualiza el botón
   function cambiarMenu(abrir) {
     menu.classList.toggle("is-open", abrir);
     boton.classList.toggle("is-open", abrir);
@@ -26,14 +34,20 @@
     boton.setAttribute("aria-label", abrir ? "Cerrar menú" : "Abrir menú");
   }
 
-  boton.addEventListener("click", function () {
+  // Al hacer clic, cambia el menú al estado contrario
+  function clickHandler() {
     cambiarMenu(boton.getAttribute("aria-expanded") !== "true");
-  });
+  }
 
-  document.addEventListener("keydown", function (evento) {
+  // Al pulsar Escape, cierra el menú si está abierto
+  function keydownHandler(evento) {
     if (evento.key === "Escape" && menu.classList.contains("is-open")) {
       cambiarMenu(false);
       boton.focus();
     }
-  });
+  }
+
+  // Eventos
+  boton.addEventListener("click", clickHandler);
+  document.addEventListener("keydown", keydownHandler);
 })();

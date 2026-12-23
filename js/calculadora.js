@@ -10,13 +10,17 @@
 (function () {
   "use strict";
 
+  // El formulario contiene el campo y los resultados
   const formulario = document.querySelector(".calculator__panel");
-  const campoIngresos = document.getElementById("ingresos");
-  const salidaCuota = document.getElementById("resultado-cuota");
-  const salidaIrpf = document.getElementById("resultado-irpf");
-  const salidaNeto = document.getElementById("resultado-neto");
+  if (!formulario) {
+    return;
+  }
+
+  const campoIngresos = formulario.querySelector("#ingresos");
+  const salidaCuota = formulario.querySelector("#resultado-cuota");
+  const salidaIrpf = formulario.querySelector("#resultado-irpf");
+  const salidaNeto = formulario.querySelector("#resultado-neto");
   if (
-    !formulario ||
     !campoIngresos ||
     !salidaCuota ||
     !salidaIrpf ||
@@ -25,7 +29,8 @@
     return;
   }
 
-  function calcularCuota(ingresos) {
+  // Devuelve la cuota según el tramo de ingresos
+  const calcularCuota = (ingresos) => {
     if (ingresos < 900) {
       return 230;
     }
@@ -36,9 +41,11 @@
       return 370;
     }
     return 440;
-  }
+  };
 
-  function actualizarResultados() {
+  // Calcula los importes y los escribe en la página
+  const actualizarResultados = () => {
+    // Si el campo está vacío, usa 0
     const ingresos = Number(campoIngresos.value) || 0;
     const cuota = calcularCuota(ingresos);
     const irpf = Math.round(Math.max(0, ingresos - cuota) * 0.15);
@@ -46,14 +53,17 @@
     salidaCuota.textContent = "− " + cuota + " €";
     salidaIrpf.textContent = "− " + irpf + " €";
     salidaNeto.textContent = neto + " €";
-  }
+  };
 
+  // Recalcula al escribir
   campoIngresos.addEventListener("input", actualizarResultados);
 
-  formulario.addEventListener("submit", function (evento) {
+  // Al pulsar Enter, recalcula sin recargar la página
+  formulario.addEventListener("submit", (evento) => {
     evento.preventDefault();
     actualizarResultados();
   });
 
+  // Primer cálculo al cargar la página
   actualizarResultados();
 })();
